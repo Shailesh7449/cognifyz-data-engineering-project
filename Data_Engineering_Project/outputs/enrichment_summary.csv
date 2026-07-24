@@ -1,0 +1,6 @@
+Enrichment_Type,Category,Count
+Day_Category,Weekday,7918
+Day_Category,Weekend,3195
+Train_Type,Other,7365
+Train_Type,Suburban,2680
+Train_Type,Long_Distance,1068

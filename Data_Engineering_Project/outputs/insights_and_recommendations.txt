@@ -1,0 +1,32 @@
+RAILWAY DATA ANALYSIS - INSIGHTS AND RECOMMENDATIONS
+======================================================================
+
+KEY INSIGHTS:
+1. Busiest day is Friday with 1649 trains, quietest is Monday with 1503 trains - difference of 146 trains (9.2% of mean)
+2. Low variation across days (CV=3.4%) indicates balanced daily operations, good asset utilization
+3. Weekend avg 1597.5 vs Weekday avg 1583.6, ratio 1.01 - weekend almost equal to weekday, daily service model
+4. Weekly trend: Increasing slope 9.4 from Monday to Sunday
+5. Pearson correlation 0.381 indicates increasing trend through week
+6. Chi-square 10.83 suggests uniform distribution across days
+7. Top route CHENNAI BEACH -> TAMBARAM with 137 trains - suburban shuttle dominates
+
+RECOMMENDATIONS:
+1. Monday is quietest - schedule preventive maintenance and track blocks on Mondays to minimize disruption
+2. Friday is busiest (1649 trains) - ensure full crew and rake availability on Fridays, anticipate weekend travel demand
+3. Load balancing: Range 146 trains between busiest and quietest day - consider dynamic pricing or promotional fares on Monday to stimulate demand
+4. Suburban vs Long-distance segmentation needed: Dataset contains ~24% identified suburban but true suburban likely >50% due to cryptic naming (PL1, S1 etc) - Build improved classifier using station proximity or train number ranges
+5. Top 11 stations handle 24% traffic - prioritize infrastructure upgrades (platforms, loop lines) at CST-MUMBAI, SEALDAH, CHENNAI BEACH, HOWRAH JN., KALYAN JN.
+6. 206 stations operate only 1 day/week (weekly specials) - evaluate demand to upgrade to bi-weekly or tri-weekly for better connectivity
+7. 206 stations with single train - assess economic viability vs social obligation, consider merging or replacing with bus connectivity if low occupancy
+
+CORRELATION RESULTS:
+pearson_corr_day_number_vs_count: 0.38057575492522877
+spearman_corr: 0.1785714285714286
+spearman_p_value: 0.7016579425162729
+mean_count: 1587.5714285714287
+std_count: 49.548986274356075
+cv_percent: 3.1210555558399395
+chi_square_uniformity: 10.825159722847115
+chi_square_top_source: 5.0136452241715395
+top_source_analyzed: CST-MUMBAI
+autocorr_lag1: -0.5803226638508691

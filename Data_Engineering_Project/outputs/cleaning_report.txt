@@ -1,0 +1,10 @@
+DATA CLEANING REPORT
+==================================================
+Original shape: (11113, 5)
+Final shape: (11113, 5)
+
+Day cleaning:
+{'unique_before': ['Saturday', 'Friday', 'Wednesday', 'Tuesday', 'Monday', 'Sunday', 'Thursday', 'Mondayd', 'Thursdayd', 'Tuesdayd', 'Fridayd', 'Wednesdayd', 'Saturdayd', 'Sundayd'], 'unique_after': ['Saturday', 'Friday', 'Wednesday', 'Tuesday', 'Monday', 'Sunday', 'Thursday'], 'invalid_after': [], 'value_counts_before': {'Friday': 1471, 'Tuesday': 1454, 'Wednesday': 1448, 'Saturday': 1441, 'Sunday': 1432, 'Thursday': 1372, 'Monday': 1342, 'Fridayd': 178, 'Tuesdayd': 174, 'Sundayd': 170, 'Wednesdayd': 164, 'Mondayd': 161, 'Thursdayd': 154, 'Saturdayd': 152}, 'value_counts_after': {'Friday': 1649, 'Tuesday': 1628, 'Wednesday': 1612, 'Sunday': 1602, 'Saturday': 1593, 'Thursday': 1526, 'Monday': 1503}, 'rows_affected': 1153}
+
+Standardization:
+{'Source_Station_Name': {'double_spaces_before': 55, 'double_spaces_after': 0, 'lowercase_before': 0, 'lowercase_after': 0, 'sample_before': ['SAWANTWADI ROAD', 'MADGOAN JN.', 'MADGOAN JN.'], 'sample_after': ['SAWANTWADI ROAD', 'MADGOAN JN.', 'MADGOAN JN.']}, 'Destination_Station_Name': {'double_spaces_before': 55, 'double_spaces_after': 0, 'lowercase_before': 0, 'lowercase_after': 0, 'sample_before': ['MADGOAN JN.', 'SAWANTWADI ROAD', 'CHHATRAPATI SHAHU MAHARAJ TERMINUS'], 'sample_after': ['MADGOAN JN.', 'SAWANTWADI ROAD', 'CHHATRAPATI SHAHU MAHARAJ TERMINUS']}, 'Train_Name': {'double_spaces_before': 293, 'double_spaces_after': 0, 'lowercase_before': 5, 'lowercase_after': 0, 'sample_before': ['SWV-MAO-VLNK', 'VLNK-MAO-SWV', 'MAO-KOP SPEC'], 'sample_after': ['SWV-MAO-VLNK', 'VLNK-MAO-SWV', 'MAO-KOP SPEC']}}

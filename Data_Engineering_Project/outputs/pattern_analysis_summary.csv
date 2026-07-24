@@ -1,0 +1,2 @@
+busiest_day,busiest_count,quietest_day,quietest_count,weekday_total,weekend_total,trend,cv_percent
+Friday,1649,Monday,1503,7918,3195,Increasing,3.37112529378731

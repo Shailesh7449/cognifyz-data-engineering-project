@@ -1,0 +1,11 @@
+Metric,Value
+total_records,11113
+unique_train_numbers,11113
+unique_train_names,7580
+duplicate_train_numbers,0
+unique_source_stations,921
+unique_destination_stations,924
+total_unique_stations,933
+stations_both_source_and_destination,912
+most_common_source_station,CST-MUMBAI
+most_common_destination_station,CST-MUMBAI

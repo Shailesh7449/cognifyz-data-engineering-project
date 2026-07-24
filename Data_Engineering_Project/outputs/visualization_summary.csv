@@ -1,0 +1,12 @@
+Chart_File,Size_KB,Type,Description
+boxplot_trains_per_source.png,135.7,Box,Boxplot Trains Per Source
+correlation_trains_vs_days.png,325.3,Line,Correlation Trains Vs Days
+day_distribution.png,174.0,Other,Day Distribution
+heatmap_source_day_top10.png,294.2,Bar,Heatmap Source Day Top10
+histogram_trains_per_source.png,180.2,Histogram,Histogram Trains Per Source
+line_chart_weekly_trend.png,207.3,Line,Line Chart Weekly Trend
+stacked_bar_weekday_weekend_top10.png,220.6,Bar,Stacked Bar Weekday Weekend Top10
+top_15_destination_stations.png,194.0,Bar,Top 15 Destination Stations
+top_15_source_stations.png,201.8,Bar,Top 15 Source Stations
+train_type_distribution.png,196.8,Other,Train Type Distribution
+weekday_weekend_pie.png,193.6,Pie,Weekday Weekend Pie

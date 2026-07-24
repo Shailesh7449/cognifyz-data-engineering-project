@@ -1,0 +1,9 @@
+Filter_Type,Train_Count,Percentage
+Total_Trains,11113,100.0
+Saturday_Trains,1593,14.33
+Weekend_Trains,3195,28.75
+CST_MUMBAI_Trains,513,4.62
+NEW_DELHI_Trains,107,0.96
+MUMBAI_Containing_Trains,556,5.0
+Friday_CST_MUMBAI,79,0.71
+Monday_HOWRAH,50,0.45
